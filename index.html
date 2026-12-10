@@ -1,119 +1,154 @@
 <!DOCTYPE html>
-<html lang="bn">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>LikeNovaBD - Free Fire Like ও Diamond TopUp বাংলাদেশ</title>
-<meta name="description" content="LikeNovaBD থেকে সবচেয়ে কম দামে Free Fire Like, Diamond Weekly Card ও Monthly Card কিনুন। UID দিন, bKash-এ পেমেন্ট করুন, দ্রুত ডেলিভারি পান।">
-<meta name="keywords" content="Free Fire Like, Free Fire Diamond, Free Fire TopUp BD, Weekly Card, Monthly Card, bKash TopUp, LikeNovaBD">
-<meta name="theme-color" content="#e8590c">
+<title>LikeNovaBD - Free Fire Like & Diamond TopUp</title>
+<meta name="description" content="LikeNovaBD - Buy Free Fire Likes and Diamond cards at low prices. Enter your UID, pick a package and get fast delivery.">
+<meta name="theme-color" content="#0b1a2b">
 <link rel="manifest" href="manifest.json">
-<link rel="icon" href="icon-192.png">
-<link rel="apple-touch-icon" href="icon-192.png">
-<meta property="og:title" content="LikeNovaBD - Free Fire Like ও Diamond TopUp">
-<meta property="og:description" content="কম দামে Free Fire Like ও Diamond Card। দ্রুত ডেলিভারি।">
+<link rel="icon" href="1796940023581.jpg">
+<link rel="apple-touch-icon" href="1796940023581.jpg">
+<meta property="og:title" content="LikeNovaBD - Free Fire TopUp">
+<meta property="og:description" content="Free Fire Likes and Diamond cards at the best price.">
+<meta property="og:image" content="1796940023581.jpg">
 <meta property="og:type" content="website">
-<script type="application/ld+json">
-{"@context":"https://schema.org","@type":"Organization","name":"LikeNovaBD","description":"Free Fire Like and Diamond TopUp service in Bangladesh"}
-</script>
 <style>
-*{box-sizing:border-box;margin:0;padding:0;font-family:'Segoe UI',Arial,sans-serif}
-body{background:linear-gradient(180deg,#1a0f0a 0%,#2b1409 100%);color:#fff;padding-bottom:60px;min-height:100vh}
-header{background:rgba(255,255,255,.06);backdrop-filter:blur(8px);padding:14px 18px;display:flex;justify-content:space-between;align-items:center;position:sticky;top:0;z-index:10;border-bottom:1px solid rgba(255,255,255,.1)}
-.logo{font-size:22px;font-weight:bold;color:#ff922b}
-.badge{background:#ff922b22;color:#ff922b;padding:6px 12px;border-radius:20px;font-size:13px;border:1px solid #ff922b55}
-.hero{margin:16px;padding:34px 18px;border-radius:22px;background:linear-gradient(135deg,#e8590c,#ff922b);text-align:center;box-shadow:0 10px 30px rgba(232,89,12,.4)}
-.hero h1{font-size:28px;margin-bottom:10px}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Arial,Helvetica,sans-serif}
+body{background:linear-gradient(180deg,#050b14 0%,#0b1a2b 100%);color:#e8f1f8;min-height:100vh;padding-bottom:90px}
+header{background:rgba(255,255,255,.06);backdrop-filter:blur(8px);padding:10px 16px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(0,200,255,.25);position:sticky;top:0;z-index:10}
+.brand{display:flex;align-items:center;gap:10px}
+.brand img{width:44px;height:44px;border-radius:50%;object-fit:cover;border:2px solid #19c6ff;box-shadow:0 0 12px rgba(25,198,255,.6)}
+.logo{font-size:21px;font-weight:bold;color:#fff}
+.logo span{color:#19c6ff}
+.badge{background:rgba(25,198,255,.15);color:#19c6ff;padding:6px 12px;border-radius:20px;font-size:12px;border:1px solid rgba(25,198,255,.4)}
+.hero{margin:16px;padding:26px 18px;border-radius:20px;background:linear-gradient(135deg,#0a3a5c,#0f6a8f 55%,#19c6ff);text-align:center;box-shadow:0 0 25px rgba(25,198,255,.25)}
+.hero img{width:130px;height:130px;border-radius:50%;object-fit:cover;border:3px solid #fff;box-shadow:0 0 20px rgba(25,198,255,.8);margin-bottom:12px}
+.hero h1{font-size:26px;margin-bottom:8px}
 .hero p{font-size:15px;opacity:.95}
 .stats{display:flex;gap:10px;margin:16px}
-.stat{flex:1;background:rgba(255,255,255,.07);border-radius:14px;padding:12px;text-align:center;font-size:13px}
-.stat b{display:block;font-size:18px;color:#ff922b}
+.stat{flex:1;background:rgba(255,255,255,.07);border:1px solid rgba(25,198,255,.25);border-radius:14px;padding:12px 6px;text-align:center;font-size:12px;color:#b9d3e6}
+.stat b{display:block;font-size:17px;color:#19c6ff;margin-bottom:2px}
 .section{margin:16px}
-.section h2{margin-bottom:12px;font-size:19px;color:#ff922b}
+.section h2{margin-bottom:12px;font-size:19px;color:#19c6ff}
 .pkg{background:rgba(255,255,255,.07);border-radius:16px;padding:16px;margin-bottom:12px;display:flex;justify-content:space-between;align-items:center;border:2px solid transparent;cursor:pointer;transition:.2s}
 .pkg:hover{transform:translateY(-2px)}
-.pkg.active{border-color:#ff922b;background:rgba(255,146,43,.15)}
+.pkg.active{border-color:#19c6ff;background:rgba(25,198,255,.14);box-shadow:0 0 14px rgba(25,198,255,.35)}
 .pkg-left{display:flex;align-items:center;gap:12px}
-.emoji{font-size:30px}
+.pkg img{width:40px;height:40px;object-fit:contain}
 .pkg b{font-size:17px;display:block}
-.pkg small{color:#ccc;display:block;margin-top:4px}
-.price{font-size:20px;font-weight:bold;color:#ff922b}
-input{width:100%;padding:14px;border:1px solid #ffffff30;border-radius:12px;font-size:16px;margin-bottom:10px;background:rgba(255,255,255,.08);color:#fff}
-input::placeholder{color:#bbb}
-button{width:100%;padding:15px;border:none;border-radius:12px;background:linear-gradient(135deg,#e8590c,#ff922b);color:#fff;font-size:17px;font-weight:bold;cursor:pointer}
-.pay{background:rgba(255,255,255,.07);border-radius:16px;padding:16px;margin-top:12px;display:none}
-.pay p{margin-bottom:8px;line-height:1.6}
-.num{background:#ff922b33;padding:8px 12px;border-radius:8px;font-weight:bold;display:inline-block;margin:2px 0;font-size:18px}
-.note{font-size:13px;color:#aaa;margin-top:12px;text-align:center}
-.toast{position:fixed;bottom:20px;left:50%;transform:translateX(-50%);background:#fff;color:#222;padding:12px 20px;border-radius:12px;display:none;z-index:50;font-size:14px}
-#installBtn{display:none;margin:16px;width:calc(100% - 32px);background:#fff;color:#e8590c}
-footer{text-align:center;color:#888;font-size:12px;margin-top:30px;padding:0 16px}
+.pkg small{color:#a9c4d8;display:block;margin-top:4px}
+.price{font-size:20px;font-weight:bold;color:#19c6ff;white-space:nowrap}
+input{width:100%;padding:14px;border:1px solid rgba(25,198,255,.35);background:rgba(255,255,255,.08);color:#fff;border-radius:12px;font-size:16px;margin-bottom:10px;outline:none}
+input::placeholder{color:#8fb0c6}
+input:focus{border-color:#19c6ff}
+button{width:100%;padding:15px;border:none;border-radius:12px;background:linear-gradient(135deg,#0f8fc4,#19c6ff);color:#04121f;font-size:17px;font-weight:bold;cursor:pointer}
+.pay{background:rgba(255,255,255,.07);border:1px solid rgba(25,198,255,.3);border-radius:16px;padding:16px;margin-top:12px;display:none}
+.pay p{margin-bottom:8px;line-height:1.5}
+.num{background:rgba(25,198,255,.18);color:#fff;padding:8px 12px;border-radius:8px;font-weight:bold;display:inline-block;margin:2px 0;letter-spacing:1px}
+.note{font-size:13px;color:#8fb0c6;margin-top:12px;text-align:center}
+.steps{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.step{background:rgba(255,255,255,.07);border-radius:14px;padding:14px;font-size:14px;color:#cfe3f1;border:1px solid rgba(25,198,255,.2)}
+.step b{display:block;color:#19c6ff;margin-bottom:4px}
+footer{text-align:center;padding:24px 16px;color:#7f9fb5;font-size:13px;border-top:1px solid rgba(25,198,255,.15);margin-top:20px}
+.wa{position:fixed;right:16px;bottom:16px;width:58px;height:58px;border-radius:50%;background:#25d366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 14px rgba(0,0,0,.5);text-decoration:none;font-size:30px;z-index:20}
 </style>
 </head>
 <body>
 
 <header>
-  <div class="logo">⚡ LikeNovaBD</div>
+  <div class="brand">
+    <img src="1796940023581.jpg" alt="LikeNovaBD logo">
+    <div class="logo">Like<span>Nova</span>BD</div>
+  </div>
   <div class="badge">Free Fire TopUp</div>
 </header>
 
 <div class="hero">
-  <h1>Free Fire Like ও Diamond TopUp</h1>
-  <p>UID দিন, প্যাকেজ বাছুন, দ্রুত ডেলিভারি নিন</p>
+  <img src="1796940023581.jpg" alt="LikeNovaBD">
+  <h1>Free Fire TopUp Service</h1>
+  <p>Enter your UID, select a package, and get fast delivery</p>
 </div>
-
-<button id="installBtn">📱 অ্যাপ ইনস্টল করুন</button>
 
 <div class="stats">
-  <div class="stat"><b>⚡ দ্রুত</b>ডেলিভারি</div>
-  <div class="stat"><b>💰 কম দাম</b>সেরা রেট</div>
-  <div class="stat"><b>🔒 নিরাপদ</b>bKash পেমেন্ট</div>
-</div>
-
-<main>
-<div class="section">
-  <h2>❤️ Like প্যাকেজ</h2>
-  <div class="pkg" data-name="Single Pack (220 Likes)" data-price="8"><div class="pkg-left"><span class="emoji">❤️</span><div><b>Single Pack</b><small>220 Likes, একবার</small></div></div><div class="price">8 BDT</div></div>
-  <div class="pkg" data-name="Weekly Plan" data-price="42"><div class="pkg-left"><span class="emoji">❤️</span><div><b>Weekly Plan</b><small>৭ দিন, প্রতিদিন 220 Likes</small></div></div><div class="price">42 BDT</div></div>
-  <div class="pkg" data-name="15 Days Plan" data-price="85"><div class="pkg-left"><span class="emoji">❤️</span><div><b>15 Days Plan</b><small>১৫ দিন, প্রতিদিন 220 Likes</small></div></div><div class="price">85 BDT</div></div>
-  <div class="pkg" data-name="Monthly Plan" data-price="180"><div class="pkg-left"><span class="emoji">❤️</span><div><b>Monthly Plan</b><small>৩০ দিন, প্রতিদিন 220 Likes</small></div></div><div class="price">180 BDT</div></div>
-  <div class="pkg" data-name="3 Months Plan" data-price="520"><div class="pkg-left"><span class="emoji">❤️</span><div><b>3 Months Plan</b><small>৯০ দিন, প্রতিদিন 220 Likes</small></div></div><div class="price">520 BDT</div></div>
+  <div class="stat"><b>Fast</b>Delivery</div>
+  <div class="stat"><b>Low</b>Price</div>
+  <div class="stat"><b>24/7</b>Support</div>
 </div>
 
 <div class="section">
-  <h2>💎 Diamond প্যাকেজ</h2>
-  <div class="pkg" data-name="Diamond Weekly Card" data-price="155"><div class="pkg-left"><span class="emoji">💎</span><div><b>Diamond Weekly Card</b><small>Free Fire Weekly Member</small></div></div><div class="price">155 BDT</div></div>
-  <div class="pkg" data-name="Diamond Monthly Card" data-price="765"><div class="pkg-left"><span class="emoji">💎</span><div><b>Diamond Monthly Card</b><small>Free Fire Monthly Member</small></div></div><div class="price">765 BDT</div></div>
+  <h2>Like Packages</h2>
+  <div class="pkg" data-name="Single Pack (220 Likes)" data-price="8">
+    <div class="pkg-left"><img src="https://api.iconify.design/emojione-v1:red-heart.svg" alt="Like"><div><b>Single Pack</b><small>220 Likes, Once</small></div></div>
+    <div class="price">8 BDT</div>
+  </div>
+  <div class="pkg" data-name="Weekly Plan" data-price="42">
+    <div class="pkg-left"><img src="https://api.iconify.design/emojione-v1:red-heart.svg" alt="Like"><div><b>Weekly Plan</b><small>7 Days, 220 Likes/Day</small></div></div>
+    <div class="price">42 BDT</div>
+  </div>
+  <div class="pkg" data-name="15 Days Plan" data-price="85">
+    <div class="pkg-left"><img src="https://api.iconify.design/emojione-v1:red-heart.svg" alt="Like"><div><b>15 Days Plan</b><small>15 Days, 220 Likes/Day</small></div></div>
+    <div class="price">85 BDT</div>
+  </div>
+  <div class="pkg" data-name="Monthly Plan" data-price="180">
+    <div class="pkg-left"><img src="https://api.iconify.design/emojione-v1:red-heart.svg" alt="Like"><div><b>Monthly Plan</b><small>30 Days, 220 Likes/Day</small></div></div>
+    <div class="price">180 BDT</div>
+  </div>
+  <div class="pkg" data-name="3 Months Plan" data-price="520">
+    <div class="pkg-left"><img src="https://api.iconify.design/emojione-v1:red-heart.svg" alt="Like"><div><b>3 Months Plan</b><small>90 Days, 220 Likes/Day</small></div></div>
+    <div class="price">520 BDT</div>
+  </div>
 </div>
 
 <div class="section">
-  <h2>আপনার তথ্য</h2>
-  <input id="uid" type="number" placeholder="Free Fire UID লিখুন">
-  <input id="phone" type="tel" placeholder="মোবাইল নম্বর লিখুন">
-  <button onclick="showPay()">অর্ডার করুন</button>
+  <h2>Diamond Packages</h2>
+  <div class="pkg" data-name="Diamond Weekly Card" data-price="155">
+    <div class="pkg-left"><img src="https://api.iconify.design/twemoji:gem-stone.svg" alt="Diamond"><div><b>Diamond Weekly Card</b><small>Free Fire Weekly Member</small></div></div>
+    <div class="price">155 BDT</div>
+  </div>
+  <div class="pkg" data-name="Diamond Monthly Card" data-price="765">
+    <div class="pkg-left"><img src="https://api.iconify.design/twemoji:gem-stone.svg" alt="Diamond"><div><b>Diamond Monthly Card</b><small>Free Fire Monthly Member</small></div></div>
+    <div class="price">765 BDT</div>
+  </div>
+</div>
+
+<div class="section">
+  <h2>Your Information</h2>
+  <input id="uid" type="number" placeholder="Enter Free Fire UID">
+  <input id="phone" type="tel" placeholder="Enter Mobile Number">
+  <button onclick="showPay()">Order Now</button>
 
   <div class="pay" id="pay">
-    <p><b>প্যাকেজ:</b> <span id="pName"></span></p>
-    <p><b>দাম:</b> <span id="pPrice"></span> BDT</p>
-    <p>নিচের নম্বরে Send Money করুন:</p>
+    <p><b>Package:</b> <span id="pName"></span></p>
+    <p><b>Price:</b> <span id="pPrice"></span> BDT</p>
+    <p>Send Money to the number below:</p>
     <p>bKash: <span class="num">01825936253</span></p>
     <input id="trx" type="text" placeholder="Transaction ID (TrxID)">
-    <button onclick="sendOrder()">পেমেন্ট করেছি, অর্ডার পাঠান</button>
+    <button onclick="sendOrder()">I have paid, send order</button>
   </div>
-  <p class="note">পেমেন্ট যাচাইয়ের পর অর্ডার সম্পন্ন হবে।</p>
+  <p class="note">Your order will be processed after payment verification.</p>
 </div>
-</main>
 
-<footer>© LikeNovaBD - Free Fire Like ও Diamond TopUp সার্ভিস, বাংলাদেশ</footer>
-<div class="toast" id="toast"></div>
+<div class="section">
+  <h2>How It Works</h2>
+  <div class="steps">
+    <div class="step"><b>1. Choose</b>Pick a Like or Diamond package.</div>
+    <div class="step"><b>2. Enter</b>Type your UID and mobile number.</div>
+    <div class="step"><b>3. Pay</b>Send money by bKash.</div>
+    <div class="step"><b>4. Confirm</b>Send the TrxID on WhatsApp.</div>
+  </div>
+</div>
+
+<footer>
+  &copy; 2026 LikeNovaBD. All rights reserved.<br>
+  Free Fire is a trademark of Garena. We are not affiliated with Garena.
+</footer>
+
+<a class="wa" href="https://wa.me/966562727459" target="_blank" aria-label="WhatsApp">💬</a>
 
 <script>
 var WHATSAPP='966562727459';
 var chosen=null;
-var deferredPrompt=null;
-
-function toast(t){var el=document.getElementById('toast');el.innerText=t;el.style.display='block';setTimeout(function(){el.style.display='none'},2500);}
-
 document.querySelectorAll('.pkg').forEach(function(el){
   el.onclick=function(){
     document.querySelectorAll('.pkg').forEach(function(x){x.classList.remove('active')});
@@ -121,38 +156,27 @@ document.querySelectorAll('.pkg').forEach(function(el){
     chosen={name:el.dataset.name,price:el.dataset.price};
   };
 });
-
 function showPay(){
   var uid=document.getElementById('uid').value.trim();
   var phone=document.getElementById('phone').value.trim();
-  if(!chosen){toast('আগে একটা প্যাকেজ বাছুন');return;}
-  if(uid.length<6){toast('সঠিক UID দিন');return;}
-  if(phone.length<10){toast('সঠিক মোবাইল নম্বর দিন');return;}
+  if(!chosen){alert('Please select a package first.');return;}
+  if(uid.length<6){alert('Please enter a valid UID.');return;}
+  if(phone.length<10){alert('Please enter a valid mobile number.');return;}
   document.getElementById('pName').innerText=chosen.name;
   document.getElementById('pPrice').innerText=chosen.price;
   document.getElementById('pay').style.display='block';
   document.getElementById('pay').scrollIntoView({behavior:'smooth'});
 }
-
 function sendOrder(){
   var uid=document.getElementById('uid').value.trim();
   var phone=document.getElementById('phone').value.trim();
   var trx=document.getElementById('trx').value.trim();
-  if(trx.length<6){toast('Transaction ID দিন');return;}
+  if(trx.length<6){alert('Please enter the Transaction ID.');return;}
   var msg='New Order - LikeNovaBD%0APackage: '+encodeURIComponent(chosen.name)+'%0APrice: '+chosen.price+' BDT%0AUID: '+uid+'%0APhone: '+phone+'%0ATrxID: '+trx;
   window.open('https://wa.me/'+WHATSAPP+'?text='+msg,'_blank');
 }
-
-window.addEventListener('beforeinstallprompt',function(e){
-  e.preventDefault();deferredPrompt=e;
-  document.getElementById('installBtn').style.display='block';
-});
-document.getElementById('installBtn').onclick=function(){
-  if(deferredPrompt){deferredPrompt.prompt();deferredPrompt=null;this.style.display='none';}
-};
-
 if('serviceWorker' in navigator){
-  navigator.serviceWorker.register('sw.js');
+  window.addEventListener('load',function(){navigator.serviceWorker.register('sw.js')});
 }
 </script>
 
